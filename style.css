@@ -480,6 +480,12 @@ body {
 .modal__meta-label { font-size: 0.8rem; color: var(--text-dim); }
 .modal__meta-value { font-size: 0.8rem; color: var(--text); font-weight: 500; text-align: right; }
 
+.modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .modal__verify {
   display: inline-flex;
   align-items: center;
@@ -495,6 +501,12 @@ body {
   transition: var(--transition);
 }
 .modal__verify:hover { filter: brightness(1.15); transform: translateY(-1px); }
+
+.modal__verify--secondary {
+  background: transparent;
+  border: 1.5px solid var(--cert-accent);
+  color: var(--text);
+}
 
 /* ── Footer ── */
 .footer {

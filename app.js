@@ -50,6 +50,7 @@ const badges = [
       "Covers the foundations of project management including Agile methodologies, strategic communication, and stakeholder management. Recognized by National University with 24 Continuing Education Units (CEUs).",
     skills: ["Project Management", "Agile", "Scrum", "Stakeholder Management"],
     verifyUrl: "https://www.coursera.org/account/accomplishments/",
+    certificateUrl: "certificates/google-pm-national-university-ceu.pdf",
     image: "badges/google-project-management-certificate-of-completion.png",
   },
   {
@@ -61,6 +62,7 @@ const badges = [
       "Demonstrates fluency in applying AI across brainstorming, research, communication, content creation, data analysis, and coding, including building a portfolio of AI-assisted artifacts and a vibe-coded AI solution.",
     skills: ["Brainstorming & Planning", "Research & Insights", "Writing & Communicating", "Content Creation", "Data Analysis", "App Building & Deployment"],
     verifyUrl: "https://coursera.org/share/aaeb3b012428f3c43e1ad9f2b0421b58",
+    certificateUrl: "certificates/google-ai-professional-certificate.jpeg",
     image: "badges/google-ai-professional-certificate.png",
   },
 ];
@@ -223,6 +225,14 @@ function openModal(badge) {
   document.getElementById("modal-cred").textContent = badge.credentialId;
   document.getElementById("modal-skills").textContent = badge.skills.join(", ");
   document.getElementById("modal-link").href = badge.verifyUrl;
+
+  const certLink = document.getElementById("modal-cert-link");
+  if (badge.certificateUrl) {
+    certLink.href = badge.certificateUrl;
+    certLink.hidden = false;
+  } else {
+    certLink.hidden = true;
+  }
 
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
