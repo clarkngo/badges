@@ -52,6 +52,17 @@ const badges = [
     verifyUrl: "https://www.coursera.org/account/accomplishments/",
     image: "badges/google-project-management-certificate-of-completion.png",
   },
+  {
+    tier: "course",
+    title: "Google AI Professional Certificate",
+    issuer: "Google",
+    credentialId: "8H22KKMPKW33",
+    description:
+      "Demonstrates fluency in applying AI across brainstorming, research, communication, content creation, data analysis, and coding, including building a portfolio of AI-assisted artifacts and a vibe-coded AI solution.",
+    skills: ["Brainstorming & Planning", "Research & Insights", "Writing & Communicating", "Content Creation", "Data Analysis", "App Building & Deployment"],
+    verifyUrl: "https://coursera.org/verify/professional-cert/8H22KKMPKW33",
+    image: "badges/google-ai-professional-certificate.png",
+  },
 ];
 
 // ── Render ──
