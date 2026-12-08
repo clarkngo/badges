@@ -47,7 +47,7 @@ const badges = [
     issuer: "Google",
     credentialId: "XXXXX",
     description:
-      "Covers the foundations of project management including Agile methodologies, strategic communication, and stakeholder management.",
+      "Covers the foundations of project management including Agile methodologies, strategic communication, and stakeholder management. Recognized by National University with 24 Continuing Education Units (CEUs).",
     skills: ["Project Management", "Agile", "Scrum", "Stakeholder Management"],
     verifyUrl: "https://www.coursera.org/account/accomplishments/",
     image: "badges/google-project-management-certificate-of-completion.png",
