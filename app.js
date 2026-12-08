@@ -14,7 +14,7 @@ const badges = [
     description:
       "Validates foundational understanding of AWS Cloud concepts, services, security, architecture, pricing, and support.",
     skills: ["AWS", "Cloud Concepts", "Security", "Billing & Pricing"],
-    verifyUrl: "https://www.credly.com/badges/",
+    verifyUrl: "https://www.credly.com/badges/d7526a0e-5699-488a-8913-752706f5689b/public_url",
     image: "badges/aws-cloud-practitioner-certification.png",
   },
   {
@@ -25,7 +25,7 @@ const badges = [
     description:
       "Validates competencies in system administration, security, scripting, containers, troubleshooting, and automation on Linux systems.",
     skills: ["Linux", "System Administration", "Security", "Shell Scripting", "Troubleshooting"],
-    verifyUrl: "https://www.credly.com/badges/",
+    verifyUrl: "https://www.credly.com/badges/5e7d6f78-bdd4-4066-9df0-958cbaa524b2/public_url",
     image: "badges/comptia-linux-plus-certification.png",
   },
 
@@ -38,7 +38,7 @@ const badges = [
     description:
       "Recognizes educators who have completed AWS Academy training and are accredited to deliver AWS curriculum.",
     skills: ["AWS", "Cloud Education", "Curriculum Delivery"],
-    verifyUrl: "https://www.credly.com/badges/",
+    verifyUrl: "https://www.credly.com/badges/39bbb210-3a77-497b-9dee-cbb47991a584/public_url",
     image: "badges/aws-academy-accredited-educator.png",
   },
   {
