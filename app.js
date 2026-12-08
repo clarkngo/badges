@@ -49,7 +49,6 @@ const badges = [
     description:
       "Covers the foundations of project management including Agile methodologies, strategic communication, and stakeholder management. Recognized by National University with 24 Continuing Education Units (CEUs).",
     skills: ["Project Management", "Agile", "Scrum", "Stakeholder Management"],
-    verifyUrl: "https://www.coursera.org/account/accomplishments/",
     certificateUrl: "certificates/google-pm-national-university-ceu.pdf",
     image: "badges/google-project-management-certificate-of-completion.png",
   },
@@ -224,7 +223,13 @@ function openModal(badge) {
   document.getElementById("modal-desc").textContent = badge.description;
   document.getElementById("modal-cred").textContent = badge.credentialId;
   document.getElementById("modal-skills").textContent = badge.skills.join(", ");
-  document.getElementById("modal-link").href = badge.verifyUrl;
+  const verifyLink = document.getElementById("modal-link");
+  if (badge.verifyUrl) {
+    verifyLink.href = badge.verifyUrl;
+    verifyLink.hidden = false;
+  } else {
+    verifyLink.hidden = true;
+  }
 
   const certLink = document.getElementById("modal-cert-link");
   if (badge.certificateUrl) {
