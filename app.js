@@ -60,7 +60,7 @@ const badges = [
     description:
       "Demonstrates fluency in applying AI across brainstorming, research, communication, content creation, data analysis, and coding, including building a portfolio of AI-assisted artifacts and a vibe-coded AI solution.",
     skills: ["Brainstorming & Planning", "Research & Insights", "Writing & Communicating", "Content Creation", "Data Analysis", "App Building & Deployment"],
-    verifyUrl: "https://coursera.org/verify/professional-cert/8H22KKMPKW33",
+    verifyUrl: "https://coursera.org/share/aaeb3b012428f3c43e1ad9f2b0421b58",
     image: "badges/google-ai-professional-certificate.png",
   },
 ];
