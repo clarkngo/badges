@@ -100,6 +100,18 @@ const badges = [
     certificateUrl: "certificates/claude-academy-ai-fluency-for-nonprofits-badge.pdf",
     image: "badges/claude-academy-ai-fluency-for-nonprofits.png",
   },
+  {
+    tier: "course",
+    title: "Develop Natural Language Solutions in Azure",
+    issuer: "Microsoft – Microsoft Learn",
+    credentialId: "32XVLFKH",
+    description:
+      "Microsoft Learn learning path on building language and speech solutions with Azure AI in Microsoft Foundry, with all 7 module assessments passed: Analyze text with Azure Language; Develop a text analysis agent with the Azure Language MCP server; Create speech-enabled apps with Azure Speech; Develop a speech agent with the Azure Speech MCP server; Develop an Azure Speech Voice Live agent; Translate text and speech; Develop a speech-capable generative AI application. Completed December 18, 2026.",
+    skills: ["Azure Language", "Azure Speech", "Translation", "Microsoft Foundry", "MCP Agents", "Generative AI"],
+    verifyUrl: "https://learn.microsoft.com/api/achievements/share/en-us/ClarkNgo-6337/32XVLFKH?sharingId=8AAA6E46447CDB6F",
+    certificateUrl: "certificates/microsoft-learn-develop-natural-language-solutions-azure.png",
+    image: "badges/microsoft-learn-develop-natural-language-solutions-azure.png",
+  },
 ];
 
 // ── Render ──
