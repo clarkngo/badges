@@ -112,6 +112,17 @@ const badges = [
     certificateUrl: "certificates/microsoft-learn-develop-natural-language-solutions-azure.png",
     image: "badges/microsoft-learn-develop-natural-language-solutions-azure.png",
   },
+  {
+    tier: "course",
+    title: "Microsoft Elevate Educator – Explorer",
+    issuer: "Microsoft – Microsoft Elevate",
+    credentialId: "79360027-4dcf-40f9-b517-fbbb48dfa60b",
+    description:
+      "Recognizes educators selected as Microsoft Elevate Educator Explorers, committed to professional development with Microsoft tools and AI literacy. Earned by joining the Microsoft Elevate for Educators community, completing the Elevate for Educators Explorer courses, and submitting the Explorer application. Issued December 18, 2026.",
+    skills: ["AI in Education", "Education Technology", "Teaching & Learning", "Professional Development", "Microsoft Tools"],
+    verifyUrl: "https://www.credly.com/badges/79360027-4dcf-40f9-b517-fbbb48dfa60b/public_url",
+    image: "badges/microsoft-elevate-educator-explorer.png",
+  },
 ];
 
 // ── Render ──
