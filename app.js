@@ -64,6 +64,18 @@ const badges = [
     certificateUrl: "certificates/google-ai-professional-certificate.jpeg",
     image: "badges/google-ai-professional-certificate.png",
   },
+  {
+    tier: "course",
+    title: "Claude 101",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "3a5a9bcab26b628d43b1674259168aa9",
+    description:
+      "Covers using Claude in everyday work: effective prompting with the AI Fluency framework, Chat, Cowork and Code in the desktop app, Projects, artifacts and Skills, plus Connectors, Enterprise Search and Research. Issued December 18, 2026.",
+    skills: ["Prompting", "AI Fluency", "Claude Projects & Artifacts", "Skills & Connectors", "Research"],
+    verifyUrl: "https://academy.claude.com/verify/3a5a9bcab26b628d43b1674259168aa9",
+    certificateUrl: "certificates/claude-academy-claude-101-badge.pdf",
+    image: "badges/claude-academy-claude-101.png",
+  },
 ];
 
 // ── Render ──
