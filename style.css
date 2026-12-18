@@ -288,6 +288,7 @@ body {
 
 .badge-card__bottom {
   margin-top: auto;
+  padding-top: 1rem; /* keeps the tag clear of the skill chips when they wrap */
   display: flex;
   align-items: center;
   justify-content: space-between;
