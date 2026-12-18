@@ -76,6 +76,30 @@ const badges = [
     certificateUrl: "certificates/claude-academy-claude-101-badge.pdf",
     image: "badges/claude-academy-claude-101.png",
   },
+  {
+    tier: "course",
+    title: "AI Fluency: Framework and Foundations",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "00ba68b3d00a19d7a89c535b7fc3f88f",
+    description:
+      "Covers collaborating with AI effectively, efficiently, ethically and safely using the 4D framework: Delegation, Description, Discernment and Diligence. Includes how generative AI and LLMs work, their capabilities and limits, and Automation vs. Augmentation vs. Agency. Issued December 18, 2026.",
+    skills: ["AI Fluency", "4D Framework", "Prompting", "Evaluating AI Output", "Responsible AI"],
+    verifyUrl: "https://academy.claude.com/verify/00ba68b3d00a19d7a89c535b7fc3f88f",
+    certificateUrl: "certificates/claude-academy-ai-fluency-framework-foundations-badge.pdf",
+    image: "badges/claude-academy-ai-fluency-framework-foundations.png",
+  },
+  {
+    tier: "course",
+    title: "AI Fluency for Nonprofits",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "2c0747a707264f56b426f37de8d034db",
+    description:
+      "Applies the 4D AI Fluency framework to nonprofit work, including funder and policy research, grant writing in an organization's own voice, validating AI-assisted data analysis, protecting sensitive data, and drafting an organizational AI policy. Made in partnership with GivingTuesday. Issued December 18, 2026.",
+    skills: ["AI Fluency", "Grant Writing", "Data Privacy", "Data Analysis", "AI Policy"],
+    verifyUrl: "https://academy.claude.com/verify/2c0747a707264f56b426f37de8d034db",
+    certificateUrl: "certificates/claude-academy-ai-fluency-for-nonprofits-badge.pdf",
+    image: "badges/claude-academy-ai-fluency-for-nonprofits.png",
+  },
 ];
 
 // ── Render ──
