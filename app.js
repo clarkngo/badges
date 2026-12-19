@@ -123,6 +123,18 @@ const badges = [
     verifyUrl: "https://www.credly.com/badges/79360027-4dcf-40f9-b517-fbbb48dfa60b/public_url",
     image: "badges/microsoft-elevate-educator-explorer.png",
   },
+  {
+    tier: "course",
+    title: "AI Concepts for Developers and Technology Professionals",
+    issuer: "Microsoft – Microsoft Learn",
+    credentialId: "97N2HYAU",
+    description:
+      "Microsoft Learn learning path (7 modules, about 4 hours) on core AI concepts and terminology: generative AI and agents, natural language processing, speech, computer vision, AI-powered information extraction, and retrieval-augmented generation (RAG). Helps prepare for Exam AI-901: Microsoft Azure AI Fundamentals. All module assessments passed; completed December 18, 2026.",
+    skills: ["Generative AI & Agents", "Natural Language Processing", "Computer Vision", "Speech", "Information Extraction", "RAG"],
+    verifyUrl: "https://learn.microsoft.com/api/achievements/share/en-us/ClarkNgo-6337/97N2HYAU?sharingId=8AAA6E46447CDB6F",
+    certificateUrl: "certificates/microsoft-learn-ai-concepts-developers-technology-professionals.png",
+    image: "badges/microsoft-learn-ai-concepts-developers-technology-professionals.png",
+  },
 ];
 
 // ── Render ──
