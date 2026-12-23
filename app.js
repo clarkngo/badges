@@ -102,6 +102,18 @@ const badges = [
   },
   {
     tier: "course",
+    title: "AI Capabilities and Limitations",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "dfdedd1a10d30b9633725ffc41210426",
+    description:
+      "Covers why generative AI gets some things right and others wrong, built around four properties: next token prediction, knowledge and its cutoff, working memory (the context window), and steerability. Includes how pretraining and fine-tuning shape behavior, where fabrication happens, context placement strategies, and diagnosing and fixing bad answers. Issued December 22, 2026.",
+    skills: ["AI Fluency", "Generative AI Concepts", "Context Window", "Hallucination & Fabrication", "Diagnosing AI Output"],
+    verifyUrl: "https://academy.claude.com/verify/dfdedd1a10d30b9633725ffc41210426",
+    certificateUrl: "certificates/claude-academy-ai-capabilities-and-limitations-badge.pdf",
+    image: "badges/claude-academy-ai-capabilities-and-limitations.png",
+  },
+  {
+    tier: "course",
     title: "Claude Code 101",
     issuer: "Anthropic – Claude Academy",
     credentialId: "01e8d379decafd9f8e0197fe5a2d3706",
@@ -159,6 +171,18 @@ const badges = [
     verifyUrl: "https://academy.claude.com/verify/f1fb66e3e2ac16dbe26ac2ef5f66b399",
     certificateUrl: "certificates/claude-academy-model-context-protocol-advanced-topics-badge.pdf",
     image: "badges/claude-academy-model-context-protocol-advanced-topics.png",
+  },
+  {
+    tier: "course",
+    title: "Introduction to Claude Tag",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "825d3fadf148764ef81a3b733512081b",
+    description:
+      "Covers working with Claude Tag in a team's Slack workspace: tagging Claude in channels to use the organization's existing context, choosing between DMs and public or private channels, handing off whole tasks and checking results, correcting Claude for everyone in a channel, and running scheduled or proactive ongoing work. Issued December 22, 2026.",
+    skills: ["Claude Tag", "Slack", "Task Delegation", "Team Workflows", "Scheduled Work"],
+    verifyUrl: "https://academy.claude.com/verify/825d3fadf148764ef81a3b733512081b",
+    certificateUrl: "certificates/claude-academy-introduction-to-claude-tag-badge.pdf",
+    image: "badges/claude-academy-introduction-to-claude-tag.png",
   },
   {
     tier: "course",
