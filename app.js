@@ -126,6 +126,18 @@ const badges = [
   },
   {
     tier: "course",
+    title: "Claude Code in Action",
+    issuer: "Anthropic – Claude Academy",
+    credentialId: "5bc9b97d755d2c1ded0a2da33e51f288",
+    description:
+      "Covers running Claude Code on long, unattended work and checking the results: steering long sessions with plan mode, compaction and rewind; writing a lean CLAUDE.md; skills, permission modes and hooks; scheduled tasks, headless mode, GitHub Actions and code review; verifying unsupervised runs; and sharing setups as plugins. Issued December 22, 2026.",
+    skills: ["Claude Code", "Hooks & Permissions", "Headless & Scheduled Runs", "GitHub Actions", "Plugins"],
+    verifyUrl: "https://academy.claude.com/verify/5bc9b97d755d2c1ded0a2da33e51f288",
+    certificateUrl: "certificates/claude-academy-claude-code-in-action-badge.pdf",
+    image: "badges/claude-academy-claude-code-in-action.png",
+  },
+  {
+    tier: "course",
     title: "Claude Platform 101",
     issuer: "Anthropic – Claude Academy",
     credentialId: "6506333f08bddb0abcc6c2c32bd1cd35",
